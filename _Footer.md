@@ -2,7 +2,7 @@
 
 | Documentation | Development | Community |
 | :------------ | :---------- | :-------- |
-| [[Home]] | [Repository](https://github.com/purpleparrotpartpradime/Opalith) | [Discussions](https://github.com/purpleparrotpartpradime/Opalith/discussions) | [Issues](https://github.com/purpleparrotpartpradime/Opalith/issues) | [Pull Requests](https://github.com/purpleparrotpartpradime/Opalith/pulls) | [Releases](https://github.com/purpleparrotpartpradime/Opalith/releases) | [Wiki](https://github.com/purpleparrotpartpradime/Opalith/wiki) | [License](https://github.com/purpleparrotpartpradime/Opalith/blob/main/LICENSE.md) | |
+| [Documentation](https://github.com/purpleparrotpartpradime/Opalith/wiki/Documentation-of-Opalith) | [Repository](https://github.com/purpleparrotpartpradime/Opalith) | [Discussions](https://github.com/purpleparrotpartpradime/Opalith/discussions) | [Issues](https://github.com/purpleparrotpartpradime/Opalith/issues) | [Pull Requests](https://github.com/purpleparrotpartpradime/Opalith/pulls) | [Releases](https://github.com/purpleparrotpartpradime/Opalith/releases) | [Wiki](https://github.com/purpleparrotpartpradime/Opalith/wiki) | [License](https://github.com/purpleparrotpartpradime/Opalith/blob/main/LICENSE.md) | |
 
 ---
 
