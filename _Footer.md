@@ -9,3 +9,6 @@
 Copyright © 2026 REDNAZ. All rights reserved.
 
 Opalith™ is a trademark of REDNAZ.
+
+- (+) indicates a new edition to the wiki.
+- (-) indicates a currently or nearly deprecated or unsupported feature as of the latest release.
