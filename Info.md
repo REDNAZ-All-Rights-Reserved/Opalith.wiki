@@ -9,3 +9,9 @@ The `MonoLithos` engine is the backend of Opalith. The engine is a `Windows Form
 ### Documentation
 
 For more info on Opalith and the MonoLithos engine, please refer to the _[documentation](https://github.com/purpleparrotpartpradime/Opalith/wiki/Documentation-of-Opalith)_
+
+#### Currently Supported Programming Languages
+
+These are the programming languages that Opalith currently supports:
+
+C#
